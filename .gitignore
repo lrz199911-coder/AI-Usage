@@ -1,0 +1,17 @@
+# Compiled Windows binaries (publish in GitHub Releases)
+*.exe
+*.dll
+*.test
+*.out
+
+# Logs & user runtime configs
+logs/
+usage.json
+crash-*.txt
+*.log
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
